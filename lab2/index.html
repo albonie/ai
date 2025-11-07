@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h1>Lista zadań</h1>
+
+<input type="text" id="searchInput" class="search-box" placeholder="Wyszukaj zadanie (min. 2 znaki)...">
+
+<ul id="todoList"></ul>
+
+<div class="add-section">
+    <div class="input-group">
+        <input type="text" id="newTodoInput" placeholder="Nowe zadanie (3-255 znaków)">
+        <input type="date" id="newTodoDate">
+        <button id="addBtn">Dodaj</button>
+    </div>
+    <div id="errorMessage" class="error-message"></div>
+</div>
+
+<script src="TodoItem.js"></script>
+</body>
+</html>
