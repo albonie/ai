@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Mapa puzzle</title>
+
+    <link
+            rel="stylesheet"
+            href="https://unpkg.com/leaflet@latest/dist/leaflet.css"
+    >
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Mapa – puzzle</h1>
+
+<div id="controls">
+    <button id="btnLocation">Moja lokalizacja</button>
+    <button id="btnDownload">Pobierz mapę</button>
+    <button id="btnNotifications">Włącz powiadomienia</button>
+    <div id="coords">Współrzędne: brak</div>
+</div>
+
+<div id="map"></div>
+
+<h2>Stół z puzzlami</h2>
+<p id="info">
+    Najpierw kliknij „Pobierz mapę”, a potem ułóż puzzle w siatce 4 × 4.
+</p>
+
+<div id="puzzle-area">
+    <div id="puzzle-grid">
+    </div>
+
+    <div id="pieces">
+    </div>
+</div>
+
+<script
+        src="https://unpkg.com/leaflet@latest/dist/leaflet.js">
+</script>
+
+<script
+        src="https://unpkg.com/leaflet-image@latest/leaflet-image.js">
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>

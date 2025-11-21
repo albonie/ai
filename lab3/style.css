@@ -1,0 +1,67 @@
+body {
+    margin: 20px;
+    font-family: Arial, sans-serif;
+}
+
+#controls {
+    margin-bottom: 10px;
+}
+
+#controls button {
+    margin-right: 10px;
+}
+
+#map {
+    width: 400px;
+    height: 400px;
+    border: 1px solid #333;
+    margin-bottom: 20px;
+}
+
+#info {
+    margin-bottom: 10px;
+}
+
+#puzzle-area {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+#puzzle-grid {
+    width: 400px;
+    height: 400px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    border: 1px solid #333;
+}
+
+.grid-cell {
+    border: 1px solid #aaa;
+    box-sizing: border-box;
+}
+
+.grid-cell.correct {
+    border: 2px solid green;
+}
+
+#pieces {
+    width: 420px;
+    min-height: 420px;
+    border: 1px dashed #666;
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.piece {
+    width: 100px;
+    height: 100px;
+    background-size: cover;
+    background-position: center;
+    border: 1px solid #333;
+    box-sizing: border-box;
+    cursor: move;
+}
