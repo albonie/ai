@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>AI LAB D</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-container">
+    <div id="error" class="error-message"></div>
+
+    <div class="search-bar">
+        <input id="cityInput" type="text" placeholder="Wpisz miasto, np. Szczecin">
+        <select id="unitsSelect">
+            <option value="standard">standard (Kelvin)</option>
+            <option value="metric" selected>metric (°C)</option>
+            <option value="imperial">imperial (°F)</option>
+        </select>
+        <button id="searchButton">🔍</button>
+    </div>
+
+    <div id="cardsContainer" class="cards"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

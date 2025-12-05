@@ -1,0 +1,86 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+}
+
+.app-container {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+.search-bar {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 15px;
+    align-items: center;
+}
+
+.search-bar input[type="text"] {
+    flex: 1;
+    padding: 6px 8px;
+    font-size: 14px;
+}
+
+.search-bar select {
+    padding: 6px 8px;
+    font-size: 14px;
+}
+
+.search-bar button {
+    padding: 6px 10px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.cards {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.weather-card {
+    width: 100%;
+    box-sizing: border-box;
+    background: linear-gradient(135deg, #ffffff, #f5f8ff);
+    border-radius: 6px;
+    padding: 12px 14px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    border-left: 4px solid #4a90e2;
+}
+
+.current-card {
+    border-left-color: #ff9800;
+    background: linear-gradient(135deg, #fff7e6, #fffaf0);
+}
+
+.weather-card h3 {
+    margin: 0;
+    font-size: 16px;
+    color: #222;
+}
+
+.card-subtitle {
+    font-size: 12px;
+    color: #666;
+    margin-top: 2px;
+    margin-bottom: 6px;
+}
+
+.weather-main {
+    font-size: 14px;
+    margin-bottom: 4px;
+    color: #333;
+}
+
+.weather-extra {
+    font-size: 12px;
+    color: #555;
+}
+
+.error-message {
+    color: red;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
